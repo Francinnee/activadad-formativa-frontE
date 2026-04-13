@@ -1,0 +1,45 @@
+body{
+    background: #FCEFDA;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+
+.contenedor{
+    background-color: #923E3A;
+    width: 845px;
+    height: 1000px;
+    margin: 0px;
+}
+
+
+.superior, .derecha, .central, .centrald{
+    position: relative;
+    float: left;
+    border: 2px solid white;
+    padding: 10px;
+    margin: 10px;
+    height: 450px;
+    width: 400px;
+}
+
+.profile{
+    height: 150px;
+    width: 150px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.central, p{
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.footer {
+    position: relative;
+    float: left;
+    border: 2px solid white;
+    padding: 10px;
+    margin: 10px;
+    height: 450px;
+    width: 820px;
+}
